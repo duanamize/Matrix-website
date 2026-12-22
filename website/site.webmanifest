@@ -1,0 +1,13 @@
+{
+  "name": "Matrix Techno Consulting",
+  "short_name": "Matrix",
+  "description": "Data center design, build, commissioning and lifecycle consulting.",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#080b14",
+  "theme_color": "#080b14",
+  "icons": [
+    { "src": "assets/favicon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "assets/logo.jpg", "sizes": "219x219", "type": "image/jpeg" }
+  ]
+}

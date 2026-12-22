@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Live domain
+Sitemap: https://duanamize-eta.vercel.app/sitemap.xml
