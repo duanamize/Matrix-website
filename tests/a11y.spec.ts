@@ -20,7 +20,9 @@ test("cutaway states have no violations", async ({ page }) => {
     await page.getByRole("tab", { name }).click();
     await page.getByRole("button", { name: /^Power/ }).click();
     const results = await new AxeBuilder({ page }).include("#lifecycle").withTags(tags).analyze();
-    expect(results.violations.map((v) => v.id)).toEqual([]);
+    expect(
+      results.violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target).join(", ")}`),
+    ).toEqual([]);
     await page.getByRole("button", { name: /^Power/ }).click();
   }
 });

@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { ComponentProps } from "react";
 
 const base =
-  "inline-flex min-h-12 items-center justify-center gap-3 rounded-xs px-6 text-[0.9375rem] font-semibold tracking-wide transition-colors";
+  "group inline-flex min-h-12 items-center justify-center gap-3 rounded-xs px-6 text-[0.9375rem] font-semibold tracking-wide transition-colors";
 
 const variants = {
   // Orange is reserved for the main call to action.
@@ -23,7 +23,7 @@ export function ButtonLink({ variant = "primary", className = "", children, ...p
   return (
     <Link className={buttonClass(variant, className)} {...props}>
       {children}
-      <Arrow />
+      <Arrow className="transition-transform group-hover:translate-x-1" />
     </Link>
   );
 }

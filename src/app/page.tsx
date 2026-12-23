@@ -37,7 +37,11 @@ export default async function HomePage() {
   return (
     <>
       <Hero />
-      <ClientRoster label={home.clients.label} clients={clients} />
+      <ClientRoster
+        label={home.clients.label}
+        pauseLabel={home.clients.pauseLabel}
+        clients={clients}
+      />
       <LifecycleSection />
 
       <Section
@@ -76,7 +80,7 @@ export default async function HomePage() {
         title={home.why.title}
         lede={home.why.lede}
       >
-        <ol className="border-ink border-t-2">
+        <ol className="reveal-kids border-ink border-t-2">
           {home.why.points.map((point, index) => (
             <li
               key={point.title}

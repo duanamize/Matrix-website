@@ -84,6 +84,13 @@
   .on-inverse :focus-visible {
     outline-color: var(--accent-hover);
   }
+  /* Tabs swap ink and paper at once: a cross-fade passes through unreadable mid-tones. */
+  a,
+  button:not([role="tab"]) {
+    transition-property: color, background-color, border-color, text-decoration-color;
+    transition-duration: 180ms;
+    transition-timing-function: ease-out;
+  }
   ::selection {
     background: var(--accent-hover);
     color: var(--on-accent);
@@ -190,5 +197,97 @@
   }
   .prose-sheet strong {
     font-weight: 650;
+  }
+}
+
+/*
+ * Motion. Keyframes only describe the start state, so without animation
+ * (reduced motion, older browsers) everything is simply in place.
+ * Text never fades: a faded heading delays LCP and fails contrast mid-fade.
+ */
+@keyframes rise {
+  from {
+    translate: 0 1rem;
+  }
+}
+@keyframes wipe-rise {
+  from {
+    clip-path: inset(0 0 100% 0);
+    translate: 0 2rem;
+  }
+  to {
+    clip-path: inset(-1rem -1rem -1rem -1rem);
+  }
+}
+
+/* Client ticker. Static and wrapped by default; it only scrolls when motion is welcome. */
+.marquee,
+.marquee-track {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.5rem 3rem;
+}
+.marquee-track[aria-hidden],
+.marquee-pause {
+  display: none;
+}
+@keyframes marquee {
+  to {
+    translate: -100% 0;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* On load: hero and page headers, staggered. */
+  .enter {
+    animation: rise 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) backwards;
+  }
+  .enter-1 {
+    animation-delay: 80ms;
+  }
+  .enter-2 {
+    animation-delay: 180ms;
+  }
+  .enter-3 {
+    animation-delay: 280ms;
+  }
+
+  .marquee {
+    flex-wrap: nowrap;
+    gap: 0;
+    overflow: hidden;
+    mask-image: linear-gradient(
+      to right,
+      transparent,
+      #000 4rem,
+      #000 calc(100% - 4rem),
+      transparent
+    );
+  }
+  .marquee-track,
+  .marquee-track[aria-hidden] {
+    display: flex;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    padding-right: 3rem;
+    animation: marquee 45s linear infinite;
+  }
+  .marquee-pause {
+    display: inline-flex;
+  }
+  .marquee:hover .marquee-track,
+  .roster:has(.marquee-pause input:checked) .marquee-track {
+    animation-play-state: paused;
+  }
+
+  /* On scroll: driven by the element entering the viewport. No JavaScript. */
+  @supports (animation-timeline: view()) {
+    .reveal,
+    .reveal-kids > * {
+      animation: wipe-rise linear both;
+      animation-timeline: view();
+      animation-range: entry 0px entry 220px;
+    }
   }
 }

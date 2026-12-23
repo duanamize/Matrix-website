@@ -5,7 +5,7 @@ import type { Service } from "@/content/schemas";
 /** Service lines as numbered rows, like entries in a drawing register. */
 export function ServiceIndex({ services }: { services: Service[] }) {
   return (
-    <ol className="border-ink border-t-2">
+    <ol className="reveal-kids border-ink border-t-2">
       {services.map((service) => (
         <li key={service.slug} className="border-line border-b">
           <Link

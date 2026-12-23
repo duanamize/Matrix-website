@@ -12,26 +12,18 @@ export const home = {
     lede: "Matrix Techno Consulting plans, designs and manages the delivery of data centers: site due diligence, MEP design, project management, Tier III and Tier IV commissioning, and operational handover. One accountable partner from the first survey to final acceptance.",
     secondaryCta: { label: "See the services", href: "/services" },
     drawing: {
-      sheet: "E-101",
-      title: "Concept single line diagram",
+      sheet: "A-001",
       caption:
-        "Two utility feeders and two concurrently maintainable power paths: the concept diagram produced in Stage 1.",
+        "One facility, two independent power feeds, four stages. We take it from the first site survey to handover.",
       labels: {
-        title: "Concept single line diagram",
+        title: "A data center, from site survey to handover",
         description:
-          "Two utility feeders, A and B. Each passes through an HT breaker and transformer to an LT board that is also fed by a diesel generator, then through a UPS with batteries and a PDU to one cord of a dual-corded rack. A normally open bus tie links the two LT boards.",
-        utilityA: "UTILITY A",
-        utilityB: "UTILITY B",
-        ht: "HT",
-        tx: "TX",
-        dg: "DG",
-        lt: "LT",
-        ups: "UPS",
-        pdu: "PDU",
-        rack: "DUAL-CORDED RACK",
-        pathA: "PATH A ——",
-        pathB: "PATH B – –",
-        tie: "BUS TIE (N.O.)",
+          "A two-storey data center with a row of server racks on each floor and cooling units on the roof. Two independent underground power feeds, A and B, arrive from separate utility lines on either side. Below the building are four numbered stages: site, design, build and handover.",
+        feedA: "POWER FEED A",
+        feedB: "POWER FEED B",
+        cooling: "COOLING",
+        halls: "SERVER HALLS",
+        stages: ["SITE", "DESIGN", "BUILD", "HANDOVER"],
       },
     },
   },
@@ -59,6 +51,7 @@ export const home = {
   },
   clients: {
     label: "Organisations our founder has delivered for, in previous roles",
+    pauseLabel: "Pause scrolling",
   },
   lifecycle: {
     sheet: "A-201",

@@ -3,7 +3,7 @@ import { SheetLabel } from "@/components/ui/SheetLabel";
 import { TextLink } from "@/components/ui/TextLink";
 import { home } from "@/content/pages";
 import { site } from "@/content/site";
-import { SingleLineDiagram } from "./SingleLineDiagram";
+import { HeroFigure } from "./HeroFigure";
 
 export function Hero() {
   const { hero, proof } = home;
@@ -11,19 +11,21 @@ export function Hero() {
     <section aria-labelledby="hero-title" className="border-line-strong bg-surface-raised border-b">
       <div className="sheet grid-12 gap-y-12 pt-10 pb-14 lg:pt-16 lg:pb-20">
         <div className="col-span-12 lg:col-span-7 lg:pr-6">
-          <SheetLabel>{hero.eyebrow}</SheetLabel>
-          <h1 id="hero-title" className="text-display mt-6">
+          <div className="enter">
+            <SheetLabel>{hero.eyebrow}</SheetLabel>
+          </div>
+          <h1 id="hero-title" className="text-display enter enter-1 mt-6">
             {hero.title}
           </h1>
-          <p className="text-lede text-ink-muted mt-6 max-w-[56ch]">{hero.lede}</p>
-          <div className="mt-9 flex flex-col gap-x-8 gap-y-3 sm:flex-row sm:items-center">
+          <p className="text-lede text-ink-muted enter enter-2 mt-6 max-w-[56ch]">{hero.lede}</p>
+          <div className="enter enter-3 mt-9 flex flex-col gap-x-8 gap-y-3 sm:flex-row sm:items-center">
             <ButtonLink href={site.cta.primary.href}>{site.cta.primary.label}</ButtonLink>
             <TextLink href={hero.secondaryCta.href}>{hero.secondaryCta.label}</TextLink>
           </div>
         </div>
-        <figure className="col-span-12 sm:col-span-10 sm:col-start-2 lg:col-span-5 lg:col-start-8">
-          <div className="drafting border-ink bg-surface border p-4 sm:p-6">
-            <SingleLineDiagram labels={hero.drawing.labels} />
+        <figure className="enter enter-2 col-span-12 sm:col-span-10 sm:col-start-2 lg:col-span-5 lg:col-start-8">
+          <div className="border-ink bg-inverse border p-3 sm:p-5">
+            <HeroFigure labels={hero.drawing.labels} />
           </div>
           <figcaption className="border-ink text-ink-muted flex gap-4 border border-t-0 px-4 py-3 text-sm">
             <span className="figure text-ink shrink-0 font-medium">{hero.drawing.sheet}</span>
@@ -39,7 +41,7 @@ export function Hero() {
             {proof.items.map((item) => (
               <div
                 key={item.text}
-                className="border-ink flex flex-col-reverse justify-end border-t-2 pt-4"
+                className="border-ink reveal flex flex-col-reverse justify-end border-t-2 pt-4"
               >
                 <dt className="text-ink-muted mt-2 text-sm">{item.text}</dt>
                 <dd className="flex items-baseline gap-2">

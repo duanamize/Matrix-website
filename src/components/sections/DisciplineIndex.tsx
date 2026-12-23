@@ -10,7 +10,7 @@ export function DisciplineIndex({
   detailed?: boolean;
 }) {
   return (
-    <ul className="border-line-strong grid border-t border-l sm:grid-cols-2">
+    <ul className="reveal-kids border-line-strong grid border-t border-l sm:grid-cols-2">
       {disciplines.map((discipline) => (
         <li key={discipline.slug} className="border-line-strong border-r border-b">
           <Link

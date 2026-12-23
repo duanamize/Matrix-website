@@ -39,7 +39,9 @@ export function Section({
       className={`${tones[tone]} border-line border-b`}
     >
       <div className="sheet grid-12 gap-y-10 py-16 lg:py-24">
-        <div className={split ? "col-span-12 lg:col-span-4" : "col-span-12 lg:col-span-8"}>
+        <div
+          className={`reveal ${split ? "col-span-12 lg:col-span-4" : "col-span-12 lg:col-span-8"}`}
+        >
           {sheet || label ? <SheetLabel code={sheet}>{label ?? title}</SheetLabel> : null}
           <h2 id={`${id}-title`} className={`text-title ${sheet || label ? "mt-5" : ""}`}>
             {title}
@@ -47,7 +49,9 @@ export function Section({
           {lede ? <p className="text-lede text-ink-muted mt-5 max-w-[52ch]">{lede}</p> : null}
           {aside ? <div className="mt-8">{aside}</div> : null}
         </div>
-        <div className={split ? "col-span-12 lg:col-span-7 lg:col-start-6" : "col-span-12"}>
+        <div
+          className={`reveal-kids ${split ? "col-span-12 lg:col-span-7 lg:col-start-6" : "col-span-12"}`}
+        >
           {children}
         </div>
       </div>

@@ -10,14 +10,22 @@ The site is laid out as a set of engineering drawings.
 - Sections carry **sheet references** (`S-100`, `A-201`) in monospace.
 - Data is shown as **schedules**: ruled tables and numbered lists, not cards.
 - Corners are square, rules are hairlines, and the only shadows are none.
-- Illustrations are **technical drawings drawn for this site**: a concept single line diagram in
-  the hero and a schematic site section in the lifecycle cutaway. No stock photos, no icon set.
+- Illustrations are **technical drawings drawn for this site**: a plain-language data center
+  elevation in the hero and a schematic site section in the lifecycle cutaway. No stock photos, no icon set.
 - Colour: paper off-whites and navy ink for about 90% of any screen. Orange appears only on the
   main call to action and on sign-off gates. One navy section per page at most (the cutaway),
   plus the footer.
 - Type: Archivo (variable width axis, set slightly extended for headings) and IBM Plex Mono for
   annotations and figures. Two families, both self-hosted by `next/font` at build time.
-- Motion: one 250 ms opacity transition in the cutaway. Nothing animates on scroll.
+- Motion (added December 2026 at the owner's request, replacing "nothing animates on scroll"):
+  CSS only, no library. Hero and page headers rise in on load; sections rise and wipe in on
+  scroll through `animation-timeline: view()` (browsers without it show the page static). Text
+  is never faded, because a faded heading measured LCP 3.6 s and failed contrast checks
+  mid-fade. Reduced motion turns all of it off. A page cross-fade with React `<ViewTransition>`
+  was tried and removed: it also ran on first load and froze input for about 0.6 s.
+- Hero figure (A-001) replaced the concept single line diagram (E-101), which read as noise to
+  non-technical visitors. It shows one building, server halls, cooling, two power feeds and the
+  four stages, with five plain labels.
 
 ## Technology
 

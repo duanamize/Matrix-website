@@ -16,7 +16,9 @@ version differs from older ones; read `node_modules/next/dist/docs/` before usin
   disabled. Add any new pairing to `scripts/check-contrast.mjs`.
 - Orange is for the primary call to action and sign-off gates only.
 - Design concept is an engineering drawing set: title blocks, sheet codes, ruled schedules,
-  square corners. No cards, gradients, icon sets, scroll animation or stock imagery.
+  square corners. No cards, gradients, icon sets or stock imagery.
+- Motion is CSS only (`src/styles/globals.css`: `.enter`, `.reveal`, `.reveal-kids`). Never fade
+  text in: it delays LCP and fails contrast mid-fade. Keyframes describe the start state only.
 - Never modify the logo. Never serve files from `brand-source/`.
 - Server components by default; client components only in `src/features` and the nav.
 - Cache Components is on: no `new Date()` or request APIs in pages; `generateStaticParams` must

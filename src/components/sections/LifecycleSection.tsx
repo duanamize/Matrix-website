@@ -14,7 +14,7 @@ export async function LifecycleSection() {
       className="on-inverse bg-inverse text-on-inverse"
     >
       <div className="sheet py-16 lg:py-24">
-        <div className="grid-12 mb-10 items-end gap-y-5">
+        <div className="reveal grid-12 mb-10 items-end gap-y-5">
           <div className="col-span-12 lg:col-span-6">
             <SheetLabel code={copy.sheet}>{cutaway.tabsLabel}</SheetLabel>
             <h2 id="lifecycle-title" className="text-title mt-5">

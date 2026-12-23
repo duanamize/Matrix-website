@@ -25,7 +25,7 @@ export function PageHeader({ sheet, title, lede, crumbs, titleBlock = [] }: Prop
     <div className="border-line-strong bg-surface-raised border-b">
       <JsonLd data={breadcrumbJsonLd(trail)} />
       <div className="sheet grid-12 gap-y-10 pt-8 pb-12 lg:pt-10 lg:pb-16">
-        <div className="col-span-12 lg:col-span-8">
+        <div className="enter col-span-12 lg:col-span-8">
           <nav aria-label={site.ui.breadcrumb}>
             <ol className="label text-ink-muted flex flex-wrap items-center gap-x-2 gap-y-1">
               {trail.map((crumb, index) => {
@@ -52,7 +52,7 @@ export function PageHeader({ sheet, title, lede, crumbs, titleBlock = [] }: Prop
           <h1 className="text-title mt-6 max-w-[22ch]">{title}</h1>
           <p className="text-lede text-ink-muted mt-5 max-w-[58ch]">{lede}</p>
         </div>
-        <dl className="border-ink col-span-12 self-end border sm:col-span-8 lg:col-span-4">
+        <dl className="border-ink enter enter-2 col-span-12 self-end border sm:col-span-8 lg:col-span-4">
           <div className="border-ink flex items-baseline justify-between gap-4 border-b px-4 py-2.5">
             <dt className="label text-ink-muted">{site.ui.sheet}</dt>
             <dd className="figure text-lg font-medium">{sheet}</dd>
