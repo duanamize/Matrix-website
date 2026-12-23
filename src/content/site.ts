@@ -1,0 +1,77 @@
+// Company-wide facts and shared interface copy.
+export const site = {
+  name: "Matrix Techno Consulting",
+  shortName: "Matrix",
+  locality: "Mumbai",
+  tagline: "Data center consulting from site viability to handover",
+  description:
+    "Matrix Techno Consulting is a Mumbai data center consultancy. Site viability, MEP design, project management, Tier III and Tier IV commissioning, and lifecycle operations.",
+  contact: {
+    phoneDisplay: "+91 80808 89900",
+    phoneHref: "tel:+918080889900",
+    email: "harshlal9@outlook.com",
+    addressLines: [
+      "22A/1404, The Nest CHS",
+      "Nr. S M Shetty School, Powai",
+      "Mumbai 400076, Maharashtra, India",
+    ],
+    locality: "Mumbai",
+    region: "Maharashtra",
+    postalCode: "400076",
+    country: "IN",
+    gstin: "27AAKPL2306C1Z5",
+    mapUrl: "https://www.google.com/maps/search/?api=1&query=Powai%2C+Mumbai+400076",
+  },
+  nav: [
+    { label: "Services", href: "/services" },
+    { label: "Process", href: "/process" },
+    { label: "Projects", href: "/projects" },
+    { label: "About", href: "/about" },
+    { label: "Contact", href: "/contact" },
+  ],
+  cta: {
+    primary: { label: "Request a consultation", href: "/contact" },
+    call: "Call",
+  },
+  footer: {
+    statement:
+      "Data center consulting across the full lifecycle: site viability, design, build, commissioning and operational handover.",
+    groups: {
+      services: "Services",
+      company: "Company",
+      reach: "Reach us",
+    },
+    company: [
+      { label: "About and leadership", href: "/about" },
+      { label: "Process", href: "/process" },
+      { label: "Projects", href: "/projects" },
+      { label: "Contact", href: "/contact" },
+      { label: "Privacy policy", href: "/privacy" },
+    ],
+    allDisciplines: { label: "Technical disciplines", href: "/services#disciplines" },
+    rights: "Matrix Techno Consulting. All rights reserved.",
+    gstinLabel: "GSTIN",
+  },
+  ui: {
+    skipToContent: "Skip to content",
+    home: "Home",
+    menu: "Menu",
+    closeMenu: "Close menu",
+    mainNavigation: "Main",
+    footerNavigation: "Footer",
+    breadcrumb: "Breadcrumb",
+    logoAlt: "Matrix Techno Consulting",
+    homeLinkLabel: "Matrix Techno Consulting, home",
+    sheet: "Sheet",
+    setName: "Matrix Techno Consulting",
+    readMore: "Read more",
+    linkedin: "LinkedIn",
+    email: "Email",
+    phone: "Phone",
+    office: "Office",
+  },
+  cutClose: {
+    title: "Planning a data center?",
+    body: "Tell us the site, the target IT load and the tier. We will reply with a scope for the first stage.",
+  },
+} as const;

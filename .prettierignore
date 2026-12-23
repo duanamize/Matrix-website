@@ -1,0 +1,12 @@
+.next
+node_modules
+website
+public
+brand-source
+playwright-report
+test-results
+screenshots
+package-lock.json
+next-env.d.ts
+AGENTS.md
+*.mdx

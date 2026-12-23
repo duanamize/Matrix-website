@@ -1,0 +1,58 @@
+/*
+ * Design tokens.
+ * 1. Brand palette: raw values taken from the logo. Never use these in components.
+ * 2. Semantic tokens: the only colours components may use (exposed to Tailwind in globals.css).
+ * scripts/check-contrast.mjs reads this file and verifies every text/background pairing.
+ */
+:root {
+  /* 1. Brand palette */
+  --navy: #06233d;
+  --teal: #1a6e86;
+  --teal-bright: #07a0b0;
+  --orange: #ee8a14;
+  --gold: #eda812;
+  --green: #2fb05f;
+  --maroon: #6b1f2c;
+
+  /* Neutrals: white and cool off-whites mixed from navy */
+  --white: #ffffff;
+  --navy-025: #f5f7f9;
+  --navy-050: #e8edf1;
+  --navy-100: #cbd5dd;
+  --navy-400: #6a7f91;
+  --navy-600: #3f566b;
+  --navy-800: #0c2f4e;
+  --navy-700: #2b4a66;
+  --navy-200: #b4c4d1;
+  /* Maroon tint, only for fire-system linework on navy */
+  --maroon-200: #f2a7b4;
+
+  /* 2. Semantic tokens */
+  --ink: var(--navy);
+  --ink-muted: var(--navy-600);
+  --surface: var(--navy-025);
+  --surface-raised: var(--white);
+  --surface-sunken: var(--navy-050);
+  --line: var(--navy-100);
+  --line-strong: var(--navy-400);
+  --link: var(--teal);
+
+  --inverse: var(--navy);
+  --inverse-raised: var(--navy-800);
+  --on-inverse: var(--navy-025);
+  --on-inverse-muted: var(--navy-200);
+  --line-inverse: var(--navy-700);
+  --link-inverse: var(--teal-bright);
+
+  --accent: var(--orange);
+  --accent-hover: var(--gold);
+  --on-accent: var(--navy);
+  --status: var(--green);
+  --danger: var(--maroon);
+
+  --sys-power: var(--orange);
+  --sys-cooling: var(--teal-bright);
+  --sys-civil: var(--navy-200);
+  --sys-fire: var(--maroon-200);
+  --sys-elv: var(--green);
+}

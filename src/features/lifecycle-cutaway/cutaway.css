@@ -1,0 +1,130 @@
+/* Lifecycle cutaway drawing. Colours come from the system tokens; state from data attributes. */
+.cutaway {
+  --c-power: var(--sys-power);
+  --c-cooling: var(--sys-cooling);
+  --c-civil: var(--sys-civil);
+  --c-fire: var(--sys-fire);
+  --c-elv: var(--sys-elv);
+  width: 100%;
+  height: auto;
+  display: block;
+  font-family: var(--font-mono);
+}
+.cutaway [data-system] {
+  transition: opacity 0.25s ease;
+}
+.cutaway [data-system="power"] {
+  stroke: var(--c-power);
+  color: var(--c-power);
+}
+.cutaway [data-system="cooling"] {
+  stroke: var(--c-cooling);
+  color: var(--c-cooling);
+}
+.cutaway [data-system="civil"] {
+  stroke: var(--c-civil);
+  color: var(--c-civil);
+}
+.cutaway [data-system="fire"] {
+  stroke: var(--c-fire);
+  color: var(--c-fire);
+}
+.cutaway [data-system="elv"] {
+  stroke: var(--c-elv);
+  color: var(--c-elv);
+}
+.cutaway [data-system] {
+  fill: none;
+  stroke-width: 1.5;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+  vector-effect: non-scaling-stroke;
+}
+.cutaway .solid {
+  fill: currentColor;
+  stroke: none;
+}
+.cutaway .eq {
+  fill: var(--inverse);
+}
+.cutaway .heavy {
+  stroke-width: 2.5;
+}
+.cutaway .thin {
+  stroke-width: 1;
+}
+.cutaway .dash {
+  stroke-dasharray: 6 4;
+}
+.cutaway .dot {
+  stroke-dasharray: 1.5 4;
+}
+.cutaway text {
+  fill: var(--on-inverse-muted);
+  stroke: none;
+  font-size: 10.5px;
+  letter-spacing: 0.06em;
+}
+.cutaway .bubble text {
+  fill: var(--on-inverse);
+  font-size: 11px;
+  text-anchor: middle;
+}
+/* Small screens: annotations would be unreadable, so the HTML legend carries them. */
+@media (max-width: 47.99rem) {
+  .cutaway text {
+    display: none;
+  }
+}
+
+/* Highlight one system. */
+.cutaway[data-focus] [data-system] {
+  opacity: 0.22;
+}
+.cutaway[data-focus="power"] [data-system="power"],
+.cutaway[data-focus="cooling"] [data-system="cooling"],
+.cutaway[data-focus="civil"] [data-system="civil"],
+.cutaway[data-focus="fire"] [data-system="fire"],
+.cutaway[data-focus="elv"] [data-system="elv"] {
+  opacity: 1;
+  stroke-width: 2.25;
+}
+
+/* Stage visibility. */
+.cutaway .s1,
+.cutaway .s2,
+.cutaway .s3,
+.cutaway .s4,
+.cutaway .from-3 {
+  display: none;
+}
+.cutaway[data-stage="site-viability"] .s1,
+.cutaway[data-stage="detailed-design"] .s2,
+.cutaway[data-stage="implementation"] .s3,
+.cutaway[data-stage="handover"] .s4,
+.cutaway[data-stage="implementation"] .from-3,
+.cutaway[data-stage="handover"] .from-3 {
+  display: inline;
+}
+/* Stage 1: nothing is built. The building and plant are concept outlines. */
+.cutaway[data-stage="site-viability"] .built {
+  stroke-dasharray: 5 5;
+  stroke-width: 1;
+}
+.cutaway[data-stage="site-viability"] .detail {
+  display: none;
+}
+/* Stage 2: design linework. */
+.cutaway[data-stage="detailed-design"] .built {
+  stroke-width: 1;
+}
+/* Stages 3 and 4: structure is cast. */
+.cutaway[data-stage="implementation"] .slab,
+.cutaway[data-stage="handover"] .slab {
+  fill: var(--inverse-raised);
+}
+.cutaway .status {
+  fill: var(--status);
+  stroke: var(--inverse);
+  stroke-width: 1.5;
+}
