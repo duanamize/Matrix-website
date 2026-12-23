@@ -20,12 +20,39 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&amp;family=Inter:wght@300;400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
-<noscript><style>.reveal{opacity:1!important;transform:none!important}.preloader{display:none!important}</style></noscript>
+<noscript><style>.reveal{opacity:1!important;transform:none!important}.preloader,.trailer{display:none!important}</style></noscript>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"ProfessionalService","name":"Matrix Techno Consulting","description":"Data center design, build, project management and lifecycle consulting.","telephone":"+91-8080889900","email":"harshlal9@outlook.com","address":{"@type":"PostalAddress","streetAddress":"22A/1404, The Nest CHS, Nr S M Shetty School, Powai","addressLocality":"Mumbai","postalCode":"400076","addressRegion":"Maharashtra","addressCountry":"IN"},"founder":{"@type":"Person","name":"Haresh Lalchandani","sameAs":"https://www.linkedin.com/in/haresh-lalchandani-79a0661a2/"},"areaServed":["IN","Worldwide"],"knowsAbout":["Data center design","MEP engineering","Tier III","Tier IV","Project management consultancy","Commissioning"]}
 </script>
 </head>
 <body class="page-home">
+
+<!-- Cinematic intro — first visit only -->
+<div class="trailer" id="trailer" aria-hidden="true">
+  <canvas class="trailer-canvas" id="trailerCanvas"></canvas>
+  <div class="trailer-overlay"></div>
+  <div class="trailer-content">
+    <div class="trailer-line trailer-line-1">Where uptime is everything</div>
+    <div class="trailer-line trailer-line-2">Precision-built from blueprint to handover</div>
+    <div class="trailer-line trailer-line-3">
+      <span class="trailer-stat">37+ years</span>
+      <span class="trailer-dot"></span>
+      <span class="trailer-stat">16,000+ racks</span>
+      <span class="trailer-dot"></span>
+      <span class="trailer-stat">15+ programmes</span>
+    </div>
+    <div class="trailer-line trailer-line-4">
+      <img src="assets/logo.jpg" alt="" class="trailer-logo" width="80" height="80">
+    </div>
+    <div class="trailer-line trailer-line-5">
+      <span class="trailer-brand">MATRIX</span>
+      <span class="trailer-brand-sub">Techno Consulting</span>
+    </div>
+    <div class="trailer-line trailer-line-6">Engineering the infrastructure behind<br>tomorrow's digital economy</div>
+  </div>
+  <button class="trailer-skip" id="trailerSkip">Skip <span>→</span></button>
+</div>
+
 <div class="preloader" id="preloader" aria-hidden="true">
   <div class="preloader-inner">
     <div class="preloader-logo-wrap">
@@ -93,8 +120,8 @@
   <p class="trust-label">Organisations our leadership has delivered for</p>
   <div class="marquee">
     <div class="marquee-track">
-      <span>ICICI BANK</span><span>WELLS FARGO</span><span>STATE BANK OF INDIA</span><span>ADANI GROUP</span><span>VODAFONE</span><span>BOMBAY STOCK EXCHANGE</span><span>RAILTEL</span><span>NIC &middot; GOVT. OF INDIA</span><span>MARUTI SUZUKI</span><span>BANK OF BARODA</span><span>NCDEX</span><span>THANE SMART CITY</span><span>HPE</span><span>YOTTA</span>
-      <span aria-hidden="true">ICICI BANK</span><span aria-hidden="true">WELLS FARGO</span><span aria-hidden="true">STATE BANK OF INDIA</span><span aria-hidden="true">ADANI GROUP</span><span aria-hidden="true">VODAFONE</span><span aria-hidden="true">BOMBAY STOCK EXCHANGE</span><span aria-hidden="true">RAILTEL</span><span aria-hidden="true">NIC &middot; GOVT. OF INDIA</span><span aria-hidden="true">MARUTI SUZUKI</span><span aria-hidden="true">BANK OF BARODA</span><span aria-hidden="true">NCDEX</span><span aria-hidden="true">THANE SMART CITY</span><span aria-hidden="true">HPE</span><span aria-hidden="true">YOTTA</span>
+      <img src="assets/logos/icici-bank.svg" alt="ICICI Bank" class="trust-logo"><img src="assets/logos/wells-fargo.svg" alt="Wells Fargo" class="trust-logo"><img src="assets/logos/sbi.svg" alt="State Bank of India" class="trust-logo"><img src="assets/logos/adani.svg" alt="Adani Group" class="trust-logo"><img src="assets/logos/vodafone.svg" alt="Vodafone" class="trust-logo"><img src="assets/logos/bse.svg" alt="Bombay Stock Exchange" class="trust-logo"><img src="assets/logos/railtel.svg" alt="RailTel" class="trust-logo"><img src="assets/logos/nic.svg" alt="NIC · Govt. of India" class="trust-logo"><img src="assets/logos/maruti-suzuki.svg" alt="Maruti Suzuki" class="trust-logo"><img src="assets/logos/bank-of-baroda.svg" alt="Bank of Baroda" class="trust-logo"><img src="assets/logos/ncdex.svg" alt="NCDEX" class="trust-logo"><img src="assets/logos/thane-smart-city.svg" alt="Thane Smart City" class="trust-logo"><img src="assets/logos/hpe.svg" alt="Hewlett Packard Enterprise" class="trust-logo"><img src="assets/logos/yotta.svg" alt="Yotta" class="trust-logo">
+      <img src="assets/logos/icici-bank.svg" alt="" aria-hidden="true" class="trust-logo"><img src="assets/logos/wells-fargo.svg" alt="" aria-hidden="true" class="trust-logo"><img src="assets/logos/sbi.svg" alt="" aria-hidden="true" class="trust-logo"><img src="assets/logos/adani.svg" alt="" aria-hidden="true" class="trust-logo"><img src="assets/logos/vodafone.svg" alt="" aria-hidden="true" class="trust-logo"><img src="assets/logos/bse.svg" alt="" aria-hidden="true" class="trust-logo"><img src="assets/logos/railtel.svg" alt="" aria-hidden="true" class="trust-logo"><img src="assets/logos/nic.svg" alt="" aria-hidden="true" class="trust-logo"><img src="assets/logos/maruti-suzuki.svg" alt="" aria-hidden="true" class="trust-logo"><img src="assets/logos/bank-of-baroda.svg" alt="" aria-hidden="true" class="trust-logo"><img src="assets/logos/ncdex.svg" alt="" aria-hidden="true" class="trust-logo"><img src="assets/logos/thane-smart-city.svg" alt="" aria-hidden="true" class="trust-logo"><img src="assets/logos/hpe.svg" alt="" aria-hidden="true" class="trust-logo"><img src="assets/logos/yotta.svg" alt="" aria-hidden="true" class="trust-logo">
     </div>
   </div>
 </section>
@@ -103,35 +130,35 @@
   <div class="container">
     <div class="section-head reveal">
       <span class="eyebrow">What We Deliver</span>
-      <h2>Full-Spectrum Data Center <span class="gradient-text">Consulting Services</span></h2>
+      <h2>Full-Spectrum Data Center Consulting Services</h2>
       <p>From conceptual feasibility to live operations, one accountable partner across the entire data center lifecycle.</p>
     </div>
     <div class="service-grid">
-      <article class="card spot tilt service-card reveal" style="--d:0s">
+      <article class="card spot service-card reveal" style="--d:0s">
         <div class="icon-box"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 21V9l9-6 9 6v12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 21v-7h6v7M9 12h6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
         <h3>Datacenter Build: Design &amp; PMC</h3>
         <p>Design and project management consultancy and implementation services for greenfield and brownfield facilities.</p>
         <a href="services.html#dc-build" class="service-link">Learn more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       </article>
-      <article class="card spot tilt service-card reveal" style="--d:.08s">
+      <article class="card spot service-card reveal" style="--d:.08s">
         <div class="icon-box"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.8"/><path d="M12 1v3M12 20v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M1 12h3M20 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="12" r="7" stroke="currentColor" stroke-width="1.8"/></svg></div>
         <h3>OEM Alignment &amp; Service Portfolio</h3>
         <p>Technology evaluation, OEM selection and a service portfolio designed and delivered to match your facility strategy.</p>
         <a href="services.html#oem" class="service-link">Learn more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       </article>
-      <article class="card spot tilt service-card reveal" style="--d:.16s">
+      <article class="card spot service-card reveal" style="--d:.16s">
         <div class="icon-box"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 3v18h18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M7 15l4-5 3 3 5-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
         <h3>Business Development &amp; Occupancy</h3>
         <p>Presales, techno-commercial proposals and colocation sales enablement that drive occupancy and usage.</p>
         <a href="services.html#business-development" class="service-link">Learn more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       </article>
-      <article class="card spot tilt service-card reveal" style="--d:.24s">
+      <article class="card spot service-card reveal" style="--d:.24s">
         <div class="icon-box"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M9 9h6v6H9z" stroke="currentColor" stroke-width="1.8"/><path d="M9 2v2M15 2v2M9 20v2M15 20v2M2 9h2M2 15h2M20 9h2M20 15h2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
         <h3>Infrastructure &amp; System Requirements</h3>
         <p>Power, cooling, rack density and systems recommendations sized for today&rsquo;s load and tomorrow&rsquo;s scale.</p>
         <a href="services.html#infrastructure" class="service-link">Learn more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       </article>
-      <article class="card spot tilt service-card reveal" style="--d:.32s">
+      <article class="card spot service-card reveal" style="--d:.32s">
         <div class="icon-box"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="10" cy="7" r="4" stroke="currentColor" stroke-width="1.8"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
         <h3>Complete Lifecycle Management</h3>
         <p>Partner onboarding, contracts, training, lead management, SLA governance, billing and payment processing.</p>
@@ -150,7 +177,7 @@
   <div class="container">
     <div class="section-head reveal">
       <span class="eyebrow">Technical Depth</span>
-      <h2>Multidisciplinary <span class="gradient-text">Engineering Expertise</span></h2>
+      <h2>Multidisciplinary Engineering Expertise</h2>
       <p>One advisory desk covering every critical system inside a mission-critical facility.</p>
     </div>
     <div class="expertise-grid">
@@ -170,7 +197,7 @@
   <div class="container">
     <div class="section-head reveal">
       <span class="eyebrow">Our Methodology</span>
-      <h2>A Proven <span class="gradient-text">Four-Stage Lifecycle</span></h2>
+      <h2>A Proven Four-Stage Lifecycle</h2>
       <p>Every engagement moves through a disciplined, auditable framework, from the first feasibility study to final operational handover.</p>
     </div>
     <div class="reveal" data-tabs>
@@ -230,7 +257,7 @@
   <div class="container split">
     <div class="reveal">
       <span class="eyebrow">Why Matrix</span>
-      <h2>One Accountable Partner for <span class="gradient-text">Mission-Critical Delivery</span></h2>
+      <h2>One Accountable Partner for Mission-Critical Delivery</h2>
       <p class="lead">Many projects are handed between separate design, build and operations teams. We keep one technical vision across the whole lifecycle, which reduces risk, shortens timelines and protects your capital.</p>
       <div class="why-points">
         <div class="why-point"><span style="color:var(--cyan)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><strong>Hyperscale &amp; colocation proven</strong><p>From 1 GW campus advisory to a 450-rack turnkey national data center.</p></div></div>
@@ -254,7 +281,7 @@
   <div class="container">
     <div class="section-head reveal">
       <span class="eyebrow">Track Record</span>
-      <h2>Featured <span class="gradient-text">Programmes</span></h2>
+      <h2>Featured Programmes</h2>
       <p>Highlights from hyperscale campuses, colocation facilities and captive enterprise data centers our leadership has delivered.</p>
     </div>
     <div class="project-grid">
@@ -286,6 +313,11 @@
 </section>
 <section class="cta-band">
   <div class="container cta-inner reveal">
+    <div class="cta-stats">
+      <div class="cta-stat"><strong>37+</strong><span>Years Experience</span></div>
+      <div class="cta-stat"><strong>16K+</strong><span>Racks Deployed</span></div>
+      <div class="cta-stat"><strong>15+</strong><span>DC Programmes</span></div>
+    </div>
     <h2>Planning Your Next Data Center?</h2>
     <p>Let&rsquo;s assess site viability, define scope, and build a delivery roadmap tailored to your business.</p>
     <a href="contact.html" class="btn btn-primary btn-lg">Schedule a Discussion <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
@@ -338,6 +370,7 @@
 
 <button class="back-to-top" id="backToTop" aria-label="Back to top"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
 
+<script src="js/trailer.js" defer></script>
 <script src="js/main.js" defer></script>
 </body>
 </html>
